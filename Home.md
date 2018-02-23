@@ -11,6 +11,6 @@ there, stream is mentioned as "a type of data processing engine that is designed
 
 
 ***
-Reference 
-https://www.oreilly.com/ideas/the-world-beyond-batch-streaming-101
-https://www.oreilly.com/ideas/the-world-beyond-batch-streaming-102
+## Reference 
+* Tyler Akidau, The world beyond batch: Streaming 101 https://www.oreilly.com/ideas/the-world-beyond-batch-streaming-101
+* Typler Akidau, The world beyond batch: Streaming 102 https://www.oreilly.com/ideas/the-world-beyond-batch-streaming-102
