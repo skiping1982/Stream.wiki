@@ -8,3 +8,9 @@ there, stream is mentioned as "a type of data processing engine that is designed
 * unbounded data processing is not equal to streaming, as batch data can also be used to deal with that 
 
 * Low-latency, approximate, and/or speculative result, streaming can also be designed to balance correctness, and batch system can also used to(if that's designed to be able to deal with low-latency data) have low-latency. 
+
+
+***
+Reference 
+https://www.oreilly.com/ideas/the-world-beyond-batch-streaming-101
+https://www.oreilly.com/ideas/the-world-beyond-batch-streaming-102
