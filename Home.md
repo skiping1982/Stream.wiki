@@ -9,6 +9,10 @@ there, stream is mentioned as "**a type of data processing engine that is design
 
 * Low-latency, approximate, and/or speculative result, streaming can also be designed to balance correctness, and batch system can also used to(if that's designed to be able to deal with low-latency data) have low-latency. 
 
+it appears to be that in a time there is architect that maintaining 2 pipes for so called online and offline, that somehow emphasize difference of batch and streaming processing, however the target of our system should be well-designed enough and in that sense, i seconds the notion "streaming should be super-set of batch" that we use that streaming processing system to deal with data. 
+but how to do that, as we have to support low-latency and correctness(instead of approximate or speculative result)
+
+## [Part 1] Frameworks   
 
 ***
 ## Reference 
