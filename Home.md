@@ -1,3 +1,2 @@
-**Welcome to the Stream wiki!**
+# **Welcome to the Stream wiki!**
 [Q] Event vs Stream
-
