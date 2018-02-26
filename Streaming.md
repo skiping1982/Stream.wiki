@@ -16,8 +16,11 @@ but how to do that, as we have to support low-latency and correctness(instead of
 as we decided previously. there is actually much similarity of batch system we are used to and stream processing we are discussion, while in terms of business logic, i mean the thing you are dealing with. take the example of one system of data collection, you may still need convert, join, pass, this is also to on line AD online recommendation system. point is the business of your batch or streaming processing system are kind of same and that in terms of some processing pattern is also same. the difference we discussed above are valid and that's from other angle. 
 Take one post [Why local state matters in stream processing](https://www.oreilly.com/ideas/why-local-state-is-a-fundamental-primitive-in-stream-processing) 
 
-## [Part 1] Frameworks   
-
+## [Part 1] Frameworks/Toolset 
+### Samza   
+### Flink
+### Spark
+### Storm 
 ***
 ## Reference 
 * Tyler Akidau, The world beyond batch: Streaming 101 https://www.oreilly.com/ideas/the-world-beyond-batch-streaming-101
