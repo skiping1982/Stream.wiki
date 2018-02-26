@@ -12,9 +12,14 @@ there, stream is mentioned as "**a type of data processing engine that is design
 it appears to be that in a time there is architect that maintaining 2 pipes for so called online and offline, that somehow emphasize difference of batch and streaming processing, however the target of our system should be well-designed enough and in that sense, i seconds the notion "streaming should be super-set of batch" that we use that streaming processing system to deal with data. 
 but how to do that, as we have to support low-latency and correctness(instead of approximate or speculative result)
 
+## [Info] State in scope of Stream processing 
+as we decided previously. there is actually much similarity of batch system we are used to and stream processing we are discussion, while in terms of business logic, i mean the thing you are dealing with. take the example of one system of data collection, you may still need convert, join, pass, this is also to on line AD online recommendation system. point is the business of your batch or streaming processing system are kind of same and that in terms of some processing pattern is also same. the difference we discussed above are valid and that's from other angle. 
+Take one post [Why local state matters in stream processing](https://www.oreilly.com/ideas/why-local-state-is-a-fundamental-primitive-in-stream-processing) 
+
 ## [Part 1] Frameworks   
 
 ***
 ## Reference 
 * Tyler Akidau, The world beyond batch: Streaming 101 https://www.oreilly.com/ideas/the-world-beyond-batch-streaming-101
 * Typler Akidau, The world beyond batch: Streaming 102 https://www.oreilly.com/ideas/the-world-beyond-batch-streaming-102
+* Jay Kreps, Why local state is a fundamental primitive in stream processing https://www.oreilly.com/ideas/why-local-state-is-a-fundamental-primitive-in-stream-processing
