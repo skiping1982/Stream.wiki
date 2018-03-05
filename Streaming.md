@@ -23,6 +23,8 @@ it appears to be that in a time there is architect that maintaining 2 pipes for 
 but how to do that, as we have to support low-latency and correctness(instead of approximate or speculative result)
 
 ## [Q]Event time & Processing time
+in an ideal world, those 2 can be equal to each other. however most of the time, we found ourselves like skew, that's latency we talk about and that's the requirements we have in terms of real time kind processing. 
+ 
 
 ## Factors
 here we are about to talk potential problems with windowing, state, and out-of-order data. 
