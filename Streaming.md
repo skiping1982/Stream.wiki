@@ -31,7 +31,10 @@ so here to make it straight, the engine we are talking about is to have a system
 that depends on the nature of data set and also the way we build our execution engine upon it. 
 e.g 
 * time-agnostic event, we simply can treat those as sum of bound data, e.g. filter out user separate data. 
- 
+* approximate result, like Top-N access etc. you don't actually need specific attention to time domain(at least the source data) 
+* processing time base, that's the easy one to have with window but that may cause wrong out put in case of delayed source data, that's why what we really need, most of time is following one
+* event time base, there could be fixed window or session, however to cope with the data(nature), we should consider things like buffering to handle late coming data and also how to figure out data completeness. 
+
  
 
 
