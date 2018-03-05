@@ -27,7 +27,11 @@ in an ideal world, those 2 can be equal to each other. however most of the time,
 basically Event time is when thing happens and Processing time is when that thing had been identified by your engine. 
 
 ## Streaming Mode
-
+so here to make it straight, the engine we are talking about is to have a system, dealing with unbounded data set and having low latency, meanwhile also care about correctness. 
+that depends on the nature of data set and also the way we build our execution engine upon it. 
+e.g 
+* time-agnostic event, we simply can treat those as sum of bound data, e.g. filter out user separate data. 
+ 
  
 
 
