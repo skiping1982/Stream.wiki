@@ -25,9 +25,10 @@ but how to do that, as we have to support low-latency and correctness(instead of
 here we are about to talk potential problems with windowing, state, and out-of-order data. 
 ### Windowing
 
-### ## [Info] State in scope of Stream processing 
+### State in scope of Stream processing 
 as we decided previously. there is actually much similarity of batch system we are used to and stream processing we are discussion, while in terms of business logic, i mean the thing you are dealing with. take the example of one system of data collection, you may still need convert, join, pass, this is also to on line AD online recommendation system. point is the business of your batch or streaming processing system are kind of same and that in terms of some processing pattern is also same. the difference we discussed above are valid and that's from other angle. 
 Take one post [Why local state matters in stream processing](https://www.oreilly.com/ideas/why-local-state-is-a-fundamental-primitive-in-stream-processing) 
+### out-of-order data 
 
 
  
