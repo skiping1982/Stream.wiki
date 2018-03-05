@@ -29,7 +29,8 @@ in an ideal world, those 2 can be equal to each other. however most of the time,
 ## Factors
 here we are about to talk potential problems with windowing, state, and out-of-order data. 
 ### Windowing
-
+it's pretty straightforward that we consider unbounded data set actually as sum of bounded data set, but that may introduce great delay given the nature of distributed computing what if the data source due network, what if data processing after data collection which may introduce totally wrong temporal output. 
+Session: 
 ### State in scope of Stream processing 
 as we decided previously. there is actually much similarity of batch system we are used to and stream processing we are discussion, while in terms of business logic, i mean the thing you are dealing with. take the example of one system of data collection, you may still need convert, join, pass, this is also to on line AD online recommendation system. point is the business of your batch or streaming processing system are kind of same and that in terms of some processing pattern is also same. the difference we discussed above are valid and that's from other angle. 
 Take one post [Why local state matters in stream processing](https://www.oreilly.com/ideas/why-local-state-is-a-fundamental-primitive-in-stream-processing) 
