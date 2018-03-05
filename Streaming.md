@@ -21,6 +21,9 @@ there, stream is mentioned as "**a type of data processing engine that is design
 
 it appears to be that in a time there is architect that maintaining 2 pipes for so called online and offline, that somehow emphasize difference of batch and streaming processing, however the target of our system should be well-designed enough and in that sense, i seconds the notion "streaming should be super-set of batch" that we use that streaming processing system to deal with data. 
 but how to do that, as we have to support low-latency and correctness(instead of approximate or speculative result)
+
+## [Q]Event time & Processing time
+
 ## Factors
 here we are about to talk potential problems with windowing, state, and out-of-order data. 
 ### Windowing
