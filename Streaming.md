@@ -35,7 +35,7 @@ e.g
 * processing time base, that's the easy one to have with window but that may cause wrong out put in case of delayed source data, that's why what we really need, most of time is following one
 * event time base, there could be fixed window or session, however to cope with the data(nature), we should consider things like buffering to handle late coming data and also how to figure out data completeness. 
 
- 
+also if we take the primitive goal of steaming processing, which are low latency to process unbounded data and correctness. we now look in to some approach like window and trigger in terms of data processing algorithm. 
 
 
 ## [Part 1] Frameworks/Toolset 
