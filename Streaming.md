@@ -25,6 +25,7 @@ but how to do that, as we have to support low-latency and correctness(instead of
 ## [Q]Event time & Processing time
 in an ideal world, those 2 can be equal to each other. however most of the time, we found ourselves like skew, that's latency we talk about and that's the requirements we have in terms of real time kind processing. 
 basically Event time is when thing happens and Processing time is when that thing had been identified by your engine. 
+e.g. in Flink, the event time is depicted as https://ci.apache.org/projects/flink/flink-docs-release-1.3/dev/event_time.html
 
 ## Streaming Mode
 so here to make it straight, the engine we are talking about is to have a system, dealing with unbounded data set and having low latency, meanwhile also care about correctness. 
@@ -36,14 +37,13 @@ e.g
 * event time base, there could be fixed window or session, however to cope with the data(nature), we should consider things like buffering to handle late coming data and also how to figure out data completeness. 
 
 also if we take the primitive goal of steaming processing, which are low latency to process unbounded data and correctness. we now look in to some approach like window and trigger in terms of data processing algorithm. 
+introduction in streaming 101 and Flink as well to have a solid understanding of Fixed Window/Heuristic window https://www.oreilly.com/ideas/the-world-beyond-batch-streaming-101
+in Flink it's called tumbling window and sliding window. 
+https://ci.apache.org/projects/flink/flink-docs-release-1.3/dev/windows.html
+Point is you should have logic to transform unlimited data to relatively practical data from processing perspective. (however to consider the major difference of Batch and Stream, you should have other means like trigger or watermarks to make the processing engine as a whole is well designed for unbounded data processing. 
 
 
-## [Part 1] Frameworks/Toolset 
-### Samza   
-### Flink
-### Spark
-### Storm 
-***
+
 
 # Backup 
 ## Factors
